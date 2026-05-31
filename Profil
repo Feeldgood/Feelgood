@@ -1,0 +1,81 @@
+# FEELGOOD – Mindset | Motivation | Mentale Stärke
+
+> *Kontrolliere deine Gedanken. Gestalte dein Leben.*
+
+---
+
+## Über das Projekt
+
+**FEELGOOD** ist eine persönliche Homepage, die im Rahmen eines Pinterest-Affiliate-Projekts entstanden ist. Ziel der Seite ist es, Menschen auf ihrem Weg zur persönlichen Weiterentwicklung zu begleiten – mit echten Empfehlungen, die auf eigenen Erfahrungen basieren.
+
+Die Seite wurde als statische HTML-Datei erstellt und ist für den Einsatz auf [Carrd.co](https://carrd.co) optimiert.
+
+---
+
+## Inhalt der Seite
+
+- **Hero-Bereich** – Headline, Tagline & Call-to-Action
+- **Über mich** – Persönliche Geschichte von Peter
+- **4 Säulen** – Ziele, Gedanken, Disziplin, Ausdauer
+- **Empfehlungen** – 3 Affiliate-Produkte aus dem Bereich Persönlichkeitsentwicklung
+- **Pinterest CTA** – Verlinkung zum Pinterest-Kanal
+- **Impressum** – Pflichtangaben gemäß § 5 TMG
+
+---
+
+## Technischer Aufbau
+
+```
+feelgood-homepage.html   → Komplette One-Page Website (HTML/CSS/JS)
+README.md                → Diese Datei
+```
+
+**Verwendete Technologien:**
+- Reines HTML5, CSS3 & Vanilla JavaScript
+- Google Fonts: Oswald, Lora, Open Sans
+- Keine externen Frameworks oder Build-Tools erforderlich
+- Scroll-Animationen via IntersectionObserver API
+
+---
+
+## Lokale Vorschau
+
+Einfach die Datei `feelgood-homepage.html` im Browser öffnen – keine Installation nötig.
+
+```bash
+# Optional: lokaler Dev-Server mit Python
+python3 -m http.server 8080
+# → http://localhost:8080/feelgood-homepage.html
+```
+
+---
+
+## Deployment auf Carrd
+
+1. Carrd-Konto unter [carrd.co](https://carrd.co) einloggen
+2. Neues Projekt erstellen → **"Code"**-Element einfügen
+3. Inhalt der `feelgood-homepage.html` einfügen
+4. Bilder (Logos) in Carrd hochladen und Dateinamen im Code anpassen
+5. Veröffentlichen
+
+---
+
+## Affiliate-Hinweis
+
+Diese Seite enthält Affiliate-Links zu Produkten auf Digistore24. Bei einem Kauf über diese Links erhalte ich eine Provision. Für den Käufer entstehen keine Mehrkosten. Es werden ausschließlich Produkte empfohlen, von denen ich persönlich überzeugt bin.
+
+---
+
+## Kontakt & Impressum
+
+**Peter Sambor**  
+Hans-Böckler-Str. 20  
+40878 Ratingen  
+Deutschland  
+
+E-Mail: [petersambor@mail.de](mailto:petersambor@mail.de)
+
+---
+
+© 2026 FEELGOOD – Peter Sambor. Alle Rechte vorbehalten.
+
